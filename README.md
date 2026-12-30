@@ -4,7 +4,7 @@ Stdlib-only kernel: Mahadev commit-before-challenge, e-BH FDR selection,
 CoMo zero-replay credit, Concordia dual-clock verification, Ames CBF mesh
 safety filter, and burn-order job scheduling.
 
-**Status: PROPOSED — staging only.** Evidence level: v2.1 is an author
+**Status: PROPOSED — published at github.com/BrandonDucar/pillar22-kernel.** Evidence level: v2.1 is an author
 revision, checker-executed **10/10 OK** in the Cycle 23 check (the v2
 malformed-port crash — K07/K08 — is closed at code level; K04/K01/K05 fixes
 intact). **Thread D's adversarial re-probe of v2.1 is still owed** — the
@@ -26,9 +26,9 @@ kernel does not govern live dispatch until that lands.
 python3 -m unittest test_dreamnet_five_track_kernel_v2_1 -v
 ```
 
-> **License: PROPOSED.** The `LICENSE` file in this repo is MIT, staged
-> 2026-12-29. It is **not decided** — Brandon ratifies the license at publish
-> time. Do not treat this staging copy as a published grant.
+> **License: MIT.** The `LICENSE` file in this repo is MIT, staged
+> 2026-12-29 and published with this repo at
+> github.com/BrandonDucar/pillar22-kernel.
 
 ## Provenance
 
@@ -37,4 +37,4 @@ Staged locally 2026-12-29 from the graded DreamNet thread artifacts of
 as graded; every file whose graded SHA-256 was on record reproduces that hash
 byte-for-byte (see the staging packet). The source drops in
 `~/workspace/dreamnet/dropbox-check-20261229/` remain the graded record.
-This repo is a local staging extraction — **not published, no remote**.
+This repo is published at github.com/BrandonDucar/pillar22-kernel.
